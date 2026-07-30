@@ -1,0 +1,16 @@
+# Virtual Python & Jupyter Checkpoints Environments
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+# Much weight data
+*.csv
+*.parquet
+*.zip
+*.tar.gz
+*.pth
+*.h5
+
+# Private VSCode config
+.vscode/
